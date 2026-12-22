@@ -80,11 +80,17 @@ The import operations module includes:
 - Cargo handling productivity
 - Operational performance monitoring
 
+
 ## 6. Dashboard Preview
 
-The following dashboard represents a selected component of the Import Operations module.
+### Import Operations — Bulk Cargo
 
-Dashboard previews will be added following a confidentiality review.
+Vessel schedules, cargo handling progress, operational hours and handling productivity.
+
+![Import Operations](import-operations.jpg)
+
+The dashboard represents a selected component of the broader logistics digital transformation initiative.
+
 
 ## 7. Business Impact
 
@@ -106,6 +112,7 @@ Key achievements:
 - Improved cross-department information accessibility and operational visibility.
 - Supported operational monitoring across more than 140 annual vessel calls and 5 million metric tonnes of annual cargo throughput.
 
+
 ## 8. Project Deliverables
 
 - Standardized operational data management workflows
@@ -113,7 +120,8 @@ Key achievements:
 - Automated real-time operational reporting
 - Interactive logistics performance dashboards
 
+**[View Sample Logistics Operations Report (PDF)](logistics-operations-report.pdf)**
+
 Due to business confidentiality, only a selected component of the Import Operations module is presented in this portfolio.
 
-Sample reports will be added following a confidentiality review.
 
